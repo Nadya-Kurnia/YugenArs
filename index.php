@@ -252,8 +252,8 @@
         </div>
         
         <div class="row g-4">
-            <div class="col-md-4" data-aos="fade-up">
-                <div class="bg-white p-4 rounded-4 shadow-sm border border-0 h-100">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                <div class="card h-100 border-0 shadow-sm p-4 rounded-4 card-hover">
                     <div class="text-warning small mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
                     <p class="fst-italic text-secondary small">"Desain UI-nya sangat bersih dan modern. Sangat mudah dipahami oleh tim developer kami."</p>
                     <div class="d-flex align-items-center mt-4">
@@ -262,18 +262,18 @@
                     </div>
                 </div>
             </div>
-             <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-                <div class="bg-white p-4 rounded-4 shadow-sm border border-0 h-100">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                <div class="card h-100 border-0 shadow-sm p-4 rounded-4 card-hover">
                     <div class="text-warning small mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="fst-italic text-secondary small">"Revisi sangat cepat. Hasil brosur untuk event kami terlihat sangat profesional dan elegan."</p>
+                    <p class="fst-italic text-secondary small">"Revisi sangat cepat. Hasil brosur untuk event kami terlihat sangat profesional dan elegan. Josjis"</p>
                     <div class="d-flex align-items-center mt-4">
                         <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold me-3" style="width: 36px; height: 36px; font-size: 0.8rem;">S</div>
                         <div><h6 class="fw-bold mb-0 text-dark small">Sarah J.</h6><small class="text-secondary" style="font-size:0.7rem;">Marketing Mgr</small></div>
                     </div>
                 </div>
             </div>
-             <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-                <div class="bg-white p-4 rounded-4 shadow-sm border border-0 h-100">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                <div class="card h-100 border-0 shadow-sm p-4 rounded-4 card-hover">
                     <div class="text-warning small mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
                     <p class="fst-italic text-secondary small">"UX pada website Travelaa sangat diperhatikan. User flow-nya terasa sangat natural."</p>
                     <div class="d-flex align-items-center mt-4">

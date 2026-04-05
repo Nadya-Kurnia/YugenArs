@@ -57,8 +57,30 @@
         }
         .btn-outline:hover { border-color: var(--dark); background: var(--dark); color: white; }
 
-        .card-hover { transition: all 0.4s ease; border: 1px solid #f1f5f9; background: white; }
+        .card-hover { transition: all 0.4s ease; border: 1px solid #f1f5f9; background: white; cursor: pointer; }
         .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px -5px rgba(0,0,0,0.08); border-color: #e2e8f0; }
+
+        .team-card { cursor: pointer; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .team-card:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(0,0,0,0.12); }
+
+        .skill-pill {
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1.5px solid #cfd9ff;
+    color: #1f3cff;
+    background: #fff;
+    cursor: default;
+    transition: all 0.3s ease;
+}
+
+.skill-pill.active {
+    background: linear-gradient(135deg, #2f6bff, #3b82f6);
+    color: #fff;
+    border: none;
+    box-shadow: 0 6px 18px rgba(47,107,255,0.25);
+}
         
         .text-gradient { background: linear-gradient(135deg, var(--primary) 0%, #4f46e5 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
         .badge-elegant { background: #eff6ff; color: var(--primary); font-weight: 700; padding: 6px 14px; border-radius: 6px; font-size: 0.75rem; letter-spacing: 0.5px; text-transform: uppercase; }
@@ -80,8 +102,9 @@
         <li class="nav-item"><a class="nav-link px-3" href="index.php">Home</a></li>
         <li class="nav-item"><a class="nav-link px-3" href="service.php">Services</a></li>
         <li class="nav-item"><a class="nav-link px-3" href="work.php">Work</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="our-team.php">Team</a></li>
       </ul>
-      <a href="mailto:hello@yugenars.com" class="btn btn-primary btn-sm ms-lg-3 px-4">Hire Us</a>
+        <a href="https://t.me/satorukotak" target="_blank" class="btn btn-primary rounded-pill fw-bold px-4 btn-sm">Contact Us</a>
     </div>
   </div>
 </nav>

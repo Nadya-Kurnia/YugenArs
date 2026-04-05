@@ -223,8 +223,13 @@
                             <li><i class="fas fa-check text-primary me-2"></i>Exported Assets (PNG/SVG)</li>
                             <li class="text-muted opacity-50"><i class="fas fa-times me-2"></i>Clickable Prototype</li>
                         </ul>
-                        
-                        <a href="mailto:hello@yugenars.com?subject=Starter Package" class="btn btn-outline w-100 rounded-pill fw-bold">Contact for Price</a>
+                        <!-- <a href="https://t.me/satorukotak?subject=Starter Package" class="btn btn-primary rounded-pill fw-bold px-4 btn-sm">Contact for Price</a> -->
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=graphitera837@gmail.com&su=Starter%20Package"
+                            target="_blank"
+                            class="btn btn-outline w-100 rounded-pill fw-bold">
+                            Contact for Price
+                        </a>
+
                     </div>
                 </div>
             </div>
@@ -245,8 +250,11 @@
                             <li><i class="fas fa-check text-primary me-2"></i>Style Guide & System</li>
                             <li><i class="fas fa-check text-primary me-2"></i>2 Rounds of Revision</li>
                         </ul>
-                        
-                        <a href="mailto:hello@yugenars.com?subject=Business Package" class="btn btn-primary w-100 rounded-pill fw-bold shadow">Contact for Price</a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=graphitera837@gmail.com&su=Business%20Package"
+                            target="_blank"
+                            class="btn btn-primary w-100 rounded-pill fw-bold shadow">
+                            Contact for Price
+                        </a>
                     </div>
                 </div>
             </div>
@@ -264,8 +272,11 @@
                             <li><i class="fas fa-check text-primary me-2"></i>Responsive & SEO Ready</li>
                             <li><i class="fas fa-check text-primary me-2"></i>Full Source Code</li>
                         </ul>
-                        
-                        <a href="mailto:hello@yugenars.com?subject=Custom Project" class="btn btn-outline w-100 rounded-pill fw-bold">Let's Discuss</a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=graphitera837@gmail.com&su=Custom%20Project"
+                            target="_blank"
+                            class="btn btn-primary w-100 rounded-pill fw-bold shadow">
+                            Let's Discuss
+                        </a>
                     </div>
                 </div>
             </div>

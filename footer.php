@@ -10,9 +10,10 @@
                         Crafting refined digital interfaces that balance aesthetics and usability. Let's discuss your next project.
                     </p>
                     
-                    <a href="mailto:hello@yugenars.com" class="btn btn-primary rounded-pill fw-bold px-4 btn-sm">
-                        <i class="fas fa-paper-plane me-2"></i> Send an Email
-                    </a>
+                        <a href="https://t.me/satorukotak" target="_blank"
+                        class="btn btn-primary rounded-pill fw-bold px-4 btn-sm">
+                            <i class="fab fa-telegram-plane me-2"></i> Chat on Telegram
+                        </a>
                 </div>
 
                 <div class="col-6 col-lg-2" data-aos="fade-up">
@@ -21,6 +22,7 @@
                         <li><a href="index.php" class="text-decoration-none text-secondary hover-white transition-all">Home</a></li>
                         <li><a href="service.php" class="text-decoration-none text-secondary hover-white transition-all">Services</a></li>
                         <li><a href="work.php" class="text-decoration-none text-secondary hover-white transition-all">Work</a></li>
+                        <li><a href="our-team.php" class="text-decoration-none text-secondary hover-white transition-all">Team</a></li>
                     </ul>
                 </div>
 
@@ -29,7 +31,7 @@
                     <ul class="list-unstyled d-flex flex-column gap-3 text-secondary small">
                         <li class="d-flex align-items-center gap-2">
                             <i class="fas fa-envelope text-primary"></i> 
-                            <a href="mailto:hello@yugenars.com" class="text-decoration-none text-secondary hover-white">hello@yugenars.com</a>
+                            <a href="mailto:graphitera837@gmail.com" class="text-decoration-none text-secondary hover-white">graphitera837@gmail.com</a>
                         </li>
                         <li class="d-flex align-items-start gap-2">
                             <i class="fas fa-map-marker-alt text-primary mt-1"></i>
@@ -38,9 +40,9 @@
                     </ul>
                     
                     <div class="d-flex gap-3 mt-4">
-                        <a href="#" class="text-secondary hover-white transition-all"><i class="fab fa-instagram fa-lg"></i></a>
-                        <a href="#" class="text-secondary hover-white transition-all"><i class="fab fa-linkedin fa-lg"></i></a>
-                        <a href="#" class="text-secondary hover-white transition-all"><i class="fab fa-dribbble fa-lg"></i></a>
+                        <a href="https://www.instagram.com/yugenars" target="_blank" class="text-secondary hover-white transition-all"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="https://www.linkedin.com/in/yugen-ars" target="_blank" class="text-secondary hover-white transition-all"><i class="fab fa-linkedin fa-lg"></i></a>
+                        <a href="https://dribbble.com/yugenars" target="_blank" class="text-secondary hover-white transition-all"><i class="fab fa-dribbble fa-lg"></i></a>
                     </div>
                 </div>
             </div>
@@ -50,9 +52,6 @@
             <div class="row align-items-center text-secondary" style="font-size: 0.75rem;">
                 <div class="col-md-6 text-center text-md-start">
                     &copy; <?php echo date("Y"); ?> YugenArs Studio. All Rights Reserved.
-                </div>
-                <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
-                    Minimalist & Elegant Design.
                 </div>
             </div>
         </div>
